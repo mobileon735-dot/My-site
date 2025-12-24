@@ -1,0 +1,185 @@
+‎<!DOCTYPE html>
+‎<html lang="en">
+‎<head>
+‎<meta charset="UTF-8">
+‎<meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎<title>Faizan Digital Academy | Online Quran Academy</title>
+‎
+‎<style>
+‎body{
+‎    margin:0;
+‎    font-family:Arial, sans-serif;
+‎    background:#f5f7fa;
+‎}
+‎header{
+‎    background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+‎    color:white;
+‎    text-align:center;
+‎    padding:40px 20px;
+‎}
+‎nav{
+‎    background:#162447;
+‎    display:flex;
+‎    justify-content:center;
+‎}
+‎nav a{
+‎    color:white;
+‎    padding:15px 20px;
+‎    text-decoration:none;
+‎    font-weight:bold;
+‎}
+‎nav a:hover{
+‎    background:#1e3d59;
+‎}
+‎section{
+‎    max-width:1100px;
+‎    margin:auto;
+‎    padding:40px 20px;
+‎}
+‎h2{
+‎    text-align:center;
+‎    color:#1e3d59;
+‎}
+‎.courses{
+‎    display:flex;
+‎    flex-wrap:wrap;
+‎    justify-content:center;
+‎    gap:20px;
+‎}
+‎.course{
+‎    background:white;
+‎    width:250px;
+‎    padding:20px;
+‎    border-radius:10px;
+‎    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+‎    text-align:center;
+‎}
+‎.contact-box{
+‎    background:white;
+‎    padding:30px;
+‎    border-radius:10px;
+‎    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+‎    text-align:center;
+‎}
+‎.whatsapp-btn{
+‎    display:inline-block;
+‎    background:#25D366;
+‎    color:white;
+‎    padding:15px 30px;
+‎    border-radius:30px;
+‎    text-decoration:none;
+‎    font-weight:bold;
+‎    margin-top:15px;
+‎}
+‎.whatsapp-btn:hover{
+‎    background:#1ebe5d;
+‎}
+‎form{
+‎    margin-top:30px;
+‎    text-align:left;
+‎}
+‎form input, form textarea, form select{
+‎    width:100%;
+‎    padding:12px;
+‎    margin:8px 0;
+‎    border-radius:6px;
+‎    border:1px solid #ccc;
+‎}
+‎form button{
+‎    background:#1e3d59;
+‎    color:white;
+‎    border:none;
+‎    padding:15px;
+‎    width:100%;
+‎    font-size:16px;
+‎    border-radius:6px;
+‎    cursor:pointer;
+‎}
+‎form button:hover{
+‎    background:#162447;
+‎}
+‎footer{
+‎    background:#162447;
+‎    color:white;
+‎    text-align:center;
+‎    padding:20px;
+‎    margin-top:40px;
+‎}
+‎</style>
+‎</head>
+‎
+‎<body>
+‎
+‎<header>
+‎<h1>Faizan Digital Academy</h1>
+‎<p>Professional Online Quran Academy for Kids & Adults</p>
+‎</header>
+‎
+‎<nav>
+‎<a href="#about">About</a>
+‎<a href="#courses">Courses</a>
+‎<a href="#contact">Free Trial</a>
+‎</nav>
+‎
+‎<section id="about">
+‎<h2>About Us</h2>
+‎<p style="text-align:center;">
+‎Faizan Digital Academy provides online & offline Quran education with Tajweed,
+‎Hifz and Islamic Studies by experienced teachers.
+‎</p>
+‎</section>
+‎
+‎<section id="courses">
+‎<h2>Our Courses</h2>
+‎<div class="courses">
+‎<div class="course"><h3>Madani Qaida</h3></div>
+‎<div class="course"><h3>Nazra Quran</h3></div>
+‎<div class="course"><h3>Hifz-e-Quran</h3></div>
+‎<div class="course"><h3>Islamic Studies</h3></div>
+‎</div>
+‎</section>
+‎
+‎<section id="contact">
+‎<h2>Free Trial Class</h2>
+‎
+‎<div class="contact-box">
+‎<p><strong>3 Days FREE Trial Class Available</strong></p>
+‎<p>No Age Limit | Flexible Timings</p>
+‎
+‎<a class="whatsapp-btn" href="https://wa.me/923079663296" target="_blank">
+‎📞 Chat on WhatsApp
+‎</a>
+‎
+‎<!-- FREE TRIAL FORM -->
+‎<form>
+‎<h3 style="text-align:center;color:#1e3d59;">Free Trial Registration Form</h3>
+‎
+‎<input type="text" placeholder="Student Name" required>
+‎<input type="text" placeholder="Father Name" required>
+‎<input type="text" placeholder="Address" required>
+‎<input type="tel" placeholder="Phone Number" required>
+‎<input type="email" placeholder="Gmail Address" required>
+‎
+‎<select required>
+‎<option value="">Select Course</option>
+‎<option>Madani Qaida</option>
+‎<option>Nazra Quran</option>
+‎<option>Hifz-e-Quran</option>
+‎<option>Islamic Studies</option>
+‎</select>
+‎
+‎<textarea rows="4" placeholder="Course Details / Message"></textarea>
+‎
+‎<button type="submit">Submit Free Trial Request</button>
+‎</form>
+‎
+‎</div>
+‎</section>
+‎
+‎<footer>
+‎<p>© 2025 Faizan Digital Academy | All Rights Reserved</p>
+‎</footer>
+‎
+‎</body>
+‎</html>
+‎
